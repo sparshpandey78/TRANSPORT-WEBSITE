@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fares | Public Transport Info</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>🚌 Public Transport Info</h1>
+<button id="menuBtn" aria-label="Menu">☰</button>
+<nav><ul>
+<li><a href="index.html" >Home</a></li>
+<li><a href="categories.html" >Categories</a></li>
+<li><a href="fares.html" class="active">Fares</a></li>
+<li><a href="routes.html" >Routes</a></li>
+<li><a href="guidelines.html" >Guidelines</a></li>
+<li><a href="contact.html" >Feedback</a></li>
+</ul></nav><button id="themeBtn">🌓</button></header>
+<main>
+<h2>Fare Information</h2>
+<table><caption>Approximate fare rates (sample data)</caption>
+<thead><tr><th>Mode</th><th>Rate per km</th><th>Minimum fare</th></tr></thead>
+<tbody><tr><td>Bus</td><td>Rs. 2.50</td><td>Rs. 10</td></tr><tr><td>Metro</td><td>Rs. 3.00</td><td>Rs. 10</td></tr><tr><td>Local Train</td><td>Rs. 1.20</td><td>Rs. 5</td></tr></tbody></table>
+<h3>Fare Calculator</h3>
+<form id="fareForm" novalidate>
+<label>Mode<select id="mode"><option>Bus</option><option>Metro</option><option>Train</option></select></label>
+<label>Distance (km)<input type="number" id="dist" placeholder="e.g. 12"><span class="error" id="distErr"></span></label>
+<label>Passengers<input type="number" id="pax" value="1"><span class="error" id="paxErr"></span></label>
+<label><span><input type="checkbox" id="student"> Student concession (50%)</span></label>
+<button type="submit">Calculate Fare</button>
+<div class="result" id="fareOut" aria-live="polite">Result will appear here.</div>
+</form>
+</main>
+<footer><p>&copy; 2026 Public Transport Information Website | Akhilesh Kushwaha, MITS-DU Gwalior</p></footer>
+<script src="script.js"></script></body></html>

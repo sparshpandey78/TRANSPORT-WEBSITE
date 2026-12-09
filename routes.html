@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Routes | Public Transport Info</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>🚌 Public Transport Info</h1>
+<button id="menuBtn" aria-label="Menu">☰</button>
+<nav><ul>
+<li><a href="index.html" >Home</a></li>
+<li><a href="categories.html" >Categories</a></li>
+<li><a href="fares.html" >Fares</a></li>
+<li><a href="routes.html" class="active">Routes</a></li>
+<li><a href="guidelines.html" >Guidelines</a></li>
+<li><a href="contact.html" >Feedback</a></li>
+</ul></nav><button id="themeBtn">🌓</button></header>
+<main>
+<h2>Route Information</h2>
+<div class="filters"><input type="search" id="search" placeholder="Search route, place or stop"><select id="typeFilter"><option>All</option><option>Bus</option><option>Metro</option><option>Train</option></select></div>
+<table><caption>Routes loaded from routes.xml</caption>
+<thead><tr><th>Route</th><th>Type</th><th>From → To</th><th>First</th><th>Frequency</th><th>Stops</th></tr></thead>
+<tbody id="routeBody"></tbody></table>
+</main>
+<footer><p>&copy; 2026 Public Transport Information Website | Akhilesh Kushwaha, MITS-DU Gwalior</p></footer>
+<script src="script.js"></script></body></html>

@@ -1,0 +1,30 @@
+:root{--bg:#f4f7fb;--card:#fff;--text:#1d2733;--main:#0b5ed7;--soft:#e7efff}
+body.dark{--bg:#12181f;--card:#1c252e;--text:#e8edf2;--main:#5ea1ff;--soft:#26323e}
+*{box-sizing:border-box}
+body{margin:0;font-family:Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+header{background:var(--main);color:#fff;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;padding:12px 24px}
+header h1{margin:0;font-size:1.3rem}
+nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none;padding:6px 12px;border-radius:6px}
+nav a:hover,nav a.active{background:rgba(255,255,255,.25)}
+#menuBtn{display:none}
+button,.btn{background:var(--main);color:#fff;border:0;padding:9px 16px;border-radius:6px;cursor:pointer;font-size:1rem}
+header button{background:rgba(255,255,255,.25)}
+main{max-width:1000px;margin:24px auto;padding:0 16px}
+.hero{text-align:center;padding:40px 16px;background:var(--soft);border-radius:12px}
+.cards{display:flex;flex-wrap:wrap;gap:16px;margin:20px 0}
+.card{flex:1 1 220px;background:var(--card);padding:18px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.1)}
+table{width:100%;border-collapse:collapse;background:var(--card);margin:16px 0}
+th,td{border:1px solid #9aa7b5;padding:8px;text-align:left}
+th{background:var(--main);color:#fff}
+form{background:var(--card);padding:20px;border-radius:10px;display:flex;flex-direction:column;gap:12px;max-width:520px}
+label{display:flex;flex-direction:column;gap:4px;font-weight:600}
+input,select,textarea{padding:8px;border:1px solid #9aa7b5;border-radius:6px;font-size:1rem;background:var(--bg);color:var(--text)}
+.error{color:#d93025;font-size:.85rem;min-height:1em;font-weight:400}
+.result{background:var(--soft);padding:12px;border-radius:8px;margin-top:12px}
+.acc button{width:100%;text-align:left;margin-top:8px;background:var(--soft);color:var(--text)}
+.panel{display:none;background:var(--card);padding:12px;border-radius:0 0 8px 8px}
+.panel.show{display:block}
+footer{text-align:center;padding:16px;background:var(--main);color:#fff;margin-top:30px}
+.filters{display:flex;gap:10px;flex-wrap:wrap}
+@media(max-width:700px){#menuBtn{display:block}nav ul{display:none;flex-direction:column;width:100%}nav ul.open{display:flex}}

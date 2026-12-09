@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feedback | Public Transport Info</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>🚌 Public Transport Info</h1>
+<button id="menuBtn" aria-label="Menu">☰</button>
+<nav><ul>
+<li><a href="index.html" >Home</a></li>
+<li><a href="categories.html" >Categories</a></li>
+<li><a href="fares.html" >Fares</a></li>
+<li><a href="routes.html" >Routes</a></li>
+<li><a href="guidelines.html" >Guidelines</a></li>
+<li><a href="contact.html" class="active">Feedback</a></li>
+</ul></nav><button id="themeBtn">🌓</button></header>
+<main>
+<h2>Feedback Form</h2>
+<form id="contactForm" novalidate>
+<label>Name<input id="name"><span class="error" id="nameErr"></span></label>
+<label>Email<input id="email" type="email"><span class="error" id="emailErr"></span></label>
+<label>Mobile<input id="phone"><span class="error" id="phoneErr"></span></label>
+<label>Message<textarea id="msg" rows="4"></textarea><span class="error" id="msgErr"></span></label>
+<button type="submit">Submit</button><p id="thanks" aria-live="polite"></p>
+</form>
+</main>
+<footer><p>&copy; 2026 Public Transport Information Website | Akhilesh Kushwaha, MITS-DU Gwalior</p></footer>
+<script src="script.js"></script></body></html>

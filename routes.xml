@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+  <route id="R1"><name>City Bus 101</name><type>Bus</type><from>Railway Station</from><to>Airport</to><firstDeparture>05:30</firstDeparture><frequency>15 min</frequency><stops>Railway Station, Market, University, Airport</stops></route>
+  <route id="R2"><name>Metro Blue Line</name><type>Metro</type><from>North Terminal</from><to>South Terminal</to><firstDeparture>06:00</firstDeparture><frequency>8 min</frequency><stops>North Terminal, Central, Tech Park, South Terminal</stops></route>
+  <route id="R3"><name>Metro Green Line</name><type>Metro</type><from>East Gate</from><to>West End</to><firstDeparture>06:15</firstDeparture><frequency>10 min</frequency><stops>East Gate, Central, Hospital, West End</stops></route>
+  <route id="R4"><name>Local Train L5</name><type>Train</type><from>Gwalior Junction</from><to>Morena</to><firstDeparture>06:45</firstDeparture><frequency>45 min</frequency><stops>Gwalior Junction, Banmore, Morena</stops></route>
+  <route id="R5"><name>Express Bus 22</name><type>Bus</type><from>Bus Stand</from><to>College Campus</to><firstDeparture>07:00</firstDeparture><frequency>20 min</frequency><stops>Bus Stand, Market, College Campus</stops></route>
+</routes>
